@@ -1,0 +1,25 @@
+{
+  "name": "calvinware",
+  "description": "Calvinware Claude Code plugins",
+  "owner": {
+    "name": "Calvinware",
+    "email": "troy@calvinware.com"
+  },
+  "plugins": [
+    {
+      "name": "apple-pages",
+      "source": {
+        "source": "github",
+        "repo": "calvinware/nobs_claude"
+      },
+      "description": "Export Apple Pages documents to PDF directly from Claude. Open, export, and close .pages files with no manual steps.",
+      "author": {
+        "name": "Calvinware"
+      },
+      "homepage": "https://github.com/calvinware/nobs_claude",
+      "repository": "https://github.com/calvinware/nobs_claude",
+      "category": "productivity",
+      "keywords": ["apple-pages", "pdf", "export", "macos"]
+    }
+  ]
+}
